@@ -1,8 +1,19 @@
 # Quick Start
 
-!!! tip "Prefer a notebook?"
-    See [Examples](examples/index.md) for the same content as runnable Colab
-    notebooks, including a complete pretrained-model finetuning walkthrough.
+You can go from `pip install` to a model running with real pretrained
+weights in about a minute. Here's how.
+
+!!! tip "Prefer not to install anything?"
+    Every step on this page is also available as a free, runnable
+    [Colab notebook](examples/index.md), including a full pretrained-model
+    finetuning walkthrough.
+
+## Install
+
+```bash
+pip install keras-climate
+pip install tensorflow        # or: pip install "jax[cpu]"  /  pip install torch
+```
 
 ## Building a model
 
@@ -34,6 +45,11 @@ model, report = unet_carvana()
 model.summary()
 ```
 
+Check the `report` to confirm the load. It lists every matched weight
+(`report["matched"]`), every Keras weight with no source
+(`report["missing_in_source"]`) and every unused checkpoint key, so a
+partly loaded model is never returned silently.
+
 ## Porting your own checkpoint
 
 For models without a built-in loader, use the generic weight-porting
@@ -63,3 +79,11 @@ per checkpoint family in `weights/port_weights.py`:
 python -m keras_climate.weights.port_weights \
     --model unet --checkpoint unet_carvana.pth --output unet_keras.weights.h5
 ```
+
+## Where to go next
+
+- **See it on real satellite data:** [finetune a Sentinel-2 backbone on EuroSAT](examples/finetune-pretrained-model.md).
+- **Browse what's available:** [Remote Sensing](models/remote-sensing.md),
+  [Weather](models/weather.md), [Foundation Models](models/foundation.md),
+  [Forecasting](models/forecasting.md).
+- **Bring your own data:** [190+ datasets, samplers and transforms](models/data.md).

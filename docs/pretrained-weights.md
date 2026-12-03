@@ -21,7 +21,16 @@ so callers can inspect exactly what did/didn't get matched.
 ## Coverage
 
 Not every architecture in this repo has a publicly downloadable checkpoint
-that matches it exactly.
+that matches it exactly. The table below states what each loader actually
+gives you, so you know before you download whether it is an exact match, a
+backbone only or a stand-in.
+
+!!! note
+    These checkpoints are published by their original authors and
+    organisations. keras_climate is an independent project and is not
+    affiliated with or endorsed by them. Each checkpoint stays under its
+    original licence. Check it before commercial use (Pangu-Weather, for
+    example, is non-commercial only).
 
 | Loader | Checkpoint | Match |
 |---|---|---|
