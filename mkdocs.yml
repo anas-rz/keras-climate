@@ -3,7 +3,7 @@ site_description: A Keras 3 framework of models for climate modeling and Earth o
 site_url: https://anas-rz.github.io/keras-climate/
 repo_url: https://github.com/anas-rz/keras-climate
 repo_name: anas-rz/keras-climate
-edit_uri: edit/main/docs/
+edit_uri: edit/master/docs/
 
 theme:
   name: material

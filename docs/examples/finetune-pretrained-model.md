@@ -7,8 +7,8 @@
 for land-cover classification — freeze the backbone, train a new head,
 then unfreeze and finetune end-to-end at a lower learning rate.
 
-[View in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/03_finetune_pretrained_model.ipynb){ .md-button }
-[GitHub source](https://github.com/anas-rz/keras-climate/blob/main/examples/03_finetune_pretrained_model.ipynb){ .md-button }
+[View in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/03_finetune_pretrained_model.ipynb){ .md-button }
+[GitHub source](https://github.com/anas-rz/keras-climate/blob/master/examples/03_finetune_pretrained_model.ipynb){ .md-button }
 
 ---
 

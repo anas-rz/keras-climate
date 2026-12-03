@@ -1,11 +1,11 @@
 # keras_climate
 
-![Keras Climate](https://raw.githubusercontent.com/anas-rz/keras-climate/main/docs/banner.png)
+![Keras Climate](https://raw.githubusercontent.com/anas-rz/keras-climate/master/docs/banner.png)
 
 [![PyPI](https://img.shields.io/pypi/v/keras-climate.svg)](https://pypi.org/project/keras-climate/)
 [![Tests](https://github.com/anas-rz/keras-climate/actions/workflows/tests.yml/badge.svg)](https://github.com/anas-rz/keras-climate/actions/workflows/tests.yml)
 [![Docs](https://img.shields.io/badge/docs-online-indigo.svg)](https://anas-rz.github.io/keras-climate/)
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/01_quickstart.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/01_quickstart.ipynb)
 
 **Run well-known climate and Earth-observation models from TensorFlow, JAX
 or PyTorch with one line of Keras, using the real pretrained weights.**
@@ -106,9 +106,9 @@ seg.compile(optimizer="adam", loss="sparse_categorical_crossentropy")
 
 | Notebook | What you'll do | |
 |---|---|---|
-| **Quick start** | Build and train a segmentation model and a forecaster from scratch | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/01_quickstart.ipynb) |
-| **Pretrained inference** | Load a real checkpoint and segment your own photo, with no training | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/02_pretrained_inference.ipynb) |
-| **Finetune on Sentinel-2** | Adapt a self-supervised 13-band backbone to EuroSAT land-cover classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/03_finetune_pretrained_model.ipynb) |
+| **Quick start** | Build and train a segmentation model and a forecaster from scratch | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/01_quickstart.ipynb) |
+| **Pretrained inference** | Load a real checkpoint and segment your own photo, with no training | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/02_pretrained_inference.ipynb) |
+| **Finetune on Sentinel-2** | Adapt a self-supervised 13-band backbone to EuroSAT land-cover classification | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/03_finetune_pretrained_model.ipynb) |
 
 ## Pretrained checkpoints you can load today
 

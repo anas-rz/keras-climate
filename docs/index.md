@@ -15,7 +15,7 @@ from keras_climate.weights.pretrained import prithvi_eo_100m
 encoder, report = prithvi_eo_100m()   # IBM–NASA's Prithvi checkpoint, in Keras
 ```
 
-[Try it free in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/01_quickstart.ipynb){ .md-button .md-button--primary }
+[Try it free in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/01_quickstart.ipynb){ .md-button .md-button--primary }
 [60-second Quick Start](quickstart.md){ .md-button }
 
 ---
@@ -69,7 +69,7 @@ Pick the step that fits how much time you have. Each one builds on the one
 before.
 
 1. **Under a minute:** open the
-   [quick start notebook in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/01_quickstart.ipynb)
+   [quick start notebook in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/01_quickstart.ipynb)
    and press *Run all*. Nothing to install.
 2. **About 5 minutes:** [load a real pretrained checkpoint](examples/pretrained-inference.md)
    and run inference, with no training.

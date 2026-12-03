@@ -6,8 +6,8 @@
 segmentation model and a forecasting model from scratch, and train with
 the standard `model.fit()` API.
 
-[View in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/01_quickstart.ipynb){ .md-button }
-[GitHub source](https://github.com/anas-rz/keras-climate/blob/main/examples/01_quickstart.ipynb){ .md-button }
+[View in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/01_quickstart.ipynb){ .md-button }
+[GitHub source](https://github.com/anas-rz/keras-climate/blob/master/examples/01_quickstart.ipynb){ .md-button }
 
 ---
 

@@ -4,7 +4,7 @@ Each example is a complete notebook that runs for free in Google Colab, with
 nothing to install. If you're new, take them in order: each one takes a few
 minutes and builds on the one before. The raw
 notebooks live in
-[`examples/`](https://github.com/anas-rz/keras-climate/tree/main/examples)
+[`examples/`](https://github.com/anas-rz/keras-climate/tree/master/examples)
 in the repo.
 
 ## Categories

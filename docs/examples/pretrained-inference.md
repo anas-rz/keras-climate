@@ -6,8 +6,8 @@
 **Description:** Load a real, publicly hosted checkpoint and run it on a
 photo you upload — no training required.
 
-[View in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/main/examples/02_pretrained_inference.ipynb){ .md-button }
-[GitHub source](https://github.com/anas-rz/keras-climate/blob/main/examples/02_pretrained_inference.ipynb){ .md-button }
+[View in Colab](https://colab.research.google.com/github/anas-rz/keras-climate/blob/master/examples/02_pretrained_inference.ipynb){ .md-button }
+[GitHub source](https://github.com/anas-rz/keras-climate/blob/master/examples/02_pretrained_inference.ipynb){ .md-button }
 
 ---
 
